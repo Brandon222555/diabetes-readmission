@@ -1,0 +1,25 @@
+# Data — download from UCI separately
+data/
+*.csv
+
+# Trained models and explainers
+models/
+*.pkl
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
